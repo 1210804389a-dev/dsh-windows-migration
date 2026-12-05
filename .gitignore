@@ -1,0 +1,10 @@
+# Local backups, partial copies, and test fixtures
+DSH-Backup-*/
+DSH-Restored-*/
+DSH-Projects-*/
+.dsh-backup-partial-*/
+.dsh-restore-partial-*/
+dsh-migration-fixture-*/
+migration.json
+.credentials.yaml
+.env
